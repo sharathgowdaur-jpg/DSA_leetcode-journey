@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DSA Gaming Arena — Play. Learn. Conquer.</title>
+  <meta name="description" content="Interactive Data Structures & Algorithms Gaming Arena by Sharath U R. Play 7 algorithm-powered games, visualize complexities, and track mastery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-purple" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-blue" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#home" class="brand" id="nav-home">
+        <span class="brand-icon">⚡</span>
+        <span class="brand-text">
+          <strong>DSA Gaming Arena</strong>
+          <small>Play. Learn. Conquer.</small>
+        </span>
+      </a>
+
+      <nav class="topbar-actions" aria-label="Primary Navigation">
+        <button class="btn btn-ghost" id="btn-sound" title="Toggle Sound FX" aria-pressed="true">
+          <span class="icon">🔊</span> <span class="hide-sm">Sound</span>
+        </button>
+        <button class="btn btn-ghost" id="btn-fullscreen" title="Toggle Fullscreen">
+          <span class="icon">⛶</span> <span class="hide-sm">Fullscreen</span>
+        </button>
+        <a href="https://github.com/sharathgowdaur-jpg/DSA_leetcode-journey" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          <span>GitHub Repo</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Dashboard / Hub View -->
+    <section id="hub-view" class="hub-view">
+      <!-- Hero Banner -->
+      <section class="hero-card">
+        <div class="hero-content">
+          <div class="hero-pill">🎮 7 Interactive Algorithm Games • Verified Repo Sync</div>
+          <h1>Master Algorithms Through <span class="gradient-text">Play</span></h1>
+          <p class="hero-subtitle">
+            Visualize BFS, Dijkstra, Sorting, Recursion, Backtracking, Binary Search, and Queue mechanics in real time — backed by verified LeetCode solutions.
+          </p>
+          <div class="hero-cta">
+            <button class="btn btn-primary" data-launch="maze">▶ Quick Play: Maze Runner</button>
+            <button class="btn btn-gold" data-launch="warrior">⚔️ Enter DSA Warrior</button>
+          </div>
+        </div>
+
+        <div class="hero-stats" id="hero-stats">
+          <div class="stat-tile stat-purple">
+            <span class="stat-label">Verified Solved</span>
+            <strong class="stat-value" id="stat-total">136</strong>
+            <span class="stat-sub" id="stat-lang-split">124 Python • 12 SQL</span>
+          </div>
+          <div class="stat-tile stat-green">
+            <span class="stat-label">Easy / Med / Hard</span>
+            <strong class="stat-value" id="stat-diff-split">107 / 23 / 6</strong>
+            <span class="stat-sub">Zero duplicate count</span>
+          </div>
+          <div class="stat-tile stat-blue">
+            <span class="stat-label">Arena XP</span>
+            <strong class="stat-value" id="stat-arena-xp">0</strong>
+            <span class="stat-sub" id="stat-arena-rank">Rank: Initiate</span>
+          </div>
+          <div class="stat-tile stat-gold">
+            <span class="stat-label">Games Cleared</span>
+            <strong class="stat-value" id="stat-games-cleared">0 / 7</strong>
+            <span class="stat-sub">Local progress saved</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Game Cards Grid -->
+      <section class="arena-section">
+        <div class="section-header">
+          <div>
+            <h2>🕹️ Choose Your Arena</h2>
+            <p>Each game includes interactive controls, live complexity telemetry, and saved high scores.</p>
+          </div>
+          <button class="btn btn-ghost btn-sm" id="btn-reset-progress" title="Reset saved local high scores">🗑 Reset Scores</button>
+        </div>
+
+        <div class="games-grid" id="games-grid">
+          <!-- Populated dynamically from app.js -->
+        </div>
+      </section>
+    </section>
+
+    <!-- Active Game Stage View -->
+    <section id="stage-view" class="stage-view hidden" aria-live="polite">
+      <div class="stage-toolbar">
+        <div class="stage-left">
+          <button class="btn btn-outline" id="btn-back-hub">← Back to Arena</button>
+          <div class="stage-title-wrap">
+            <h2 id="stage-title">Game Title</h2>
+            <span class="badge badge-blue" id="stage-algo-badge">Algorithm</span>
+          </div>
+        </div>
+        <div class="stage-right">
+          <button class="btn btn-ghost" id="btn-instructions">📘 Instructions & Complexity</button>
+          <button class="btn btn-ghost" id="btn-stage-fullscreen">⛶ Fullscreen</button>
+        </div>
+      </div>
+
+      <div class="stage-layout">
+        <div class="stage-canvas-panel" id="game-container">
+          <!-- Active Game renders here -->
+        </div>
+
+        <aside class="stage-info-panel" id="game-info-panel">
+          <!-- Live complexity & algorithm explanation renders here -->
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Instructions / Complexity Modal -->
+  <div class="modal-backdrop hidden" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modal-title">How to Play</h3>
+        <button class="btn btn-ghost btn-sm" id="btn-close-modal" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>DSA Gaming Arena • Built by <strong>Sharath U R</strong></span>
+      <span>100% Static • Zero Dependencies • LocalStorage Persistence</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/algorithms.js"></script>
+  <script src="assets/js/games/maze.js"></script>
+  <script src="assets/js/games/sorting.js"></script>
+  <script src="assets/js/games/hanoi.js"></script>
+  <script src="assets/js/games/snake.js"></script>
+  <script src="assets/js/games/nqueens.js"></script>
+  <script src="assets/js/games/binarySearch.js"></script>
+  <script src="assets/js/games/warrior.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
