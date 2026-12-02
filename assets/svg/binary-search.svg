@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" width="240" height="120">
+  <rect width="240" height="120" rx="12" fill="#0b1022"/>
+  <g font-family="monospace" font-size="11" text-anchor="middle">
+    <rect x="18" y="44" width="24" height="28" rx="4" fill="#0f172a" opacity="0.35"/>
+    <rect x="46" y="44" width="24" height="28" rx="4" fill="#0f172a" opacity="0.35"/>
+    <rect x="74" y="44" width="24" height="28" rx="4" fill="#172554" stroke="#00b4d8"/>
+    <rect x="102" y="44" width="24" height="28" rx="4" fill="#fbbf24">
+      <animate attributeName="opacity" values="1;0.55;1" dur="1.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="130" y="44" width="24" height="28" rx="4" fill="#172554" stroke="#00b4d8"/>
+    <rect x="158" y="44" width="24" height="28" rx="4" fill="#10b981"/>
+    <rect x="186" y="44" width="24" height="28" rx="4" fill="#0f172a" opacity="0.35"/>
+    <text x="114" y="62" fill="#070913" font-weight="bold">MID</text>
+    <text x="170" y="62" fill="#070913" font-weight="bold">★</text>
+  </g>
+</svg>

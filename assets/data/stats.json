@@ -1,0 +1,980 @@
+{
+  "generatedAt": "2026-12-02T17:40:10Z",
+  "python3": {
+    "Easy": 97,
+    "Medium": 21,
+    "Hard": 6
+  },
+  "sql": {
+    "Easy": 10,
+    "Medium": 2,
+    "Hard": 0
+  },
+  "totals": {
+    "python3": 124,
+    "sql": 12,
+    "easy": 107,
+    "medium": 23,
+    "hard": 6,
+    "all": 136
+  },
+  "percentages": {
+    "easy": 78.7,
+    "medium": 16.9,
+    "hard": 4.4
+  },
+  "problems": [
+    {
+      "id": "100",
+      "title": "Same Tree",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/100. Same Tree.py"
+    },
+    {
+      "id": "1005",
+      "title": "Maximize Sum Of Array After K Negations",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1005. Maximize Sum Of Array After K Negations.py"
+    },
+    {
+      "id": "101",
+      "title": "Symmetric Tree",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/101. Symmetric Tree.py"
+    },
+    {
+      "id": "1025",
+      "title": "Divisor Game",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1025. Divisor Game.py"
+    },
+    {
+      "id": "104",
+      "title": "Maximum Depth of Binary Tree",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/104. Maximum Depth of Binary Tree.py"
+    },
+    {
+      "id": "108",
+      "title": "Convert Sorted Array to Binary Search Tree",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/108. Convert Sorted Array to Binary Search Tree.py"
+    },
+    {
+      "id": "1108",
+      "title": "Defanging an IP Address",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1108. Defanging an IP Address.py"
+    },
+    {
+      "id": "1122",
+      "title": "Relative Sort Array",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1122. Relative Sort Array.py"
+    },
+    {
+      "id": "118",
+      "title": "Pascal's Triangle",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/118. Pascal's Triangle.py"
+    },
+    {
+      "id": "119",
+      "title": "Pascal's Triangle II",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/119. Pascal's Triangle II.py"
+    },
+    {
+      "id": "1232",
+      "title": "Check If It Is a Straight Line",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1232. Check If It Is a Straight Line.py"
+    },
+    {
+      "id": "1304",
+      "title": "Find N Unique Integers Sum up to Zero",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1304. Find N Unique Integers Sum up to Zero.py"
+    },
+    {
+      "id": "1313",
+      "title": "Decompress Run-Length Encoded List",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1313. Decompress Run-Length Encoded List.py"
+    },
+    {
+      "id": "1331",
+      "title": "Rank Transform of an Array",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1331. Rank Transform of an Array.py"
+    },
+    {
+      "id": "14",
+      "title": "Longest Common Prefix",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/14. Longest Common Prefix.py"
+    },
+    {
+      "id": "1460",
+      "title": "Make Two Arrays Equal by Reversing Subarrays",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1460. Make Two Arrays Equal by Reversing Subarrays.py"
+    },
+    {
+      "id": "1486",
+      "title": "XOR Operation in an Array",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1486. XOR Operation in an Array.py"
+    },
+    {
+      "id": "1496",
+      "title": "Path Crossing",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1496. Path Crossing.py"
+    },
+    {
+      "id": "1614",
+      "title": "Maximum Nesting Depth of the Parentheses",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1614. Maximum Nesting Depth of the Parentheses.py"
+    },
+    {
+      "id": "1700",
+      "title": "Number of Students Unable to Eat Lunch",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1700. Number of Students Unable to Eat Lunch.py"
+    },
+    {
+      "id": "171",
+      "title": "Excel Sheet Column Number",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/171. Excel Sheet Column Number.py"
+    },
+    {
+      "id": "1822",
+      "title": "Sign of the Product of an Array",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1822. Sign of the Product of an Array.py"
+    },
+    {
+      "id": "190",
+      "title": "Reverse Bits",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/190. Reverse Bits.py"
+    },
+    {
+      "id": "191",
+      "title": "Number of 1 Bits",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/191. Number of 1 Bits.py"
+    },
+    {
+      "id": "1913",
+      "title": "Maximum Product Difference Between Two Pairs",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1913. Maximum Product Difference Between Two Pairs.py"
+    },
+    {
+      "id": "1925",
+      "title": "Count Square Sum Triples",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1925. Count Square Sum Triples.py"
+    },
+    {
+      "id": "1979",
+      "title": "Find Greatest Common Divisor of Array",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1979. Find Greatest Common Divisor of Array.py"
+    },
+    {
+      "id": "2089",
+      "title": "Find Target Indices After Sorting Array",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/2089. Find Target Indices After Sorting Array.py"
+    },
+    {
+      "id": "2114",
+      "title": "Maximum Number of Words Found in Sentences",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/2114. Maximum Number of Words Found in Sentences.py"
+    },
+    {
+      "id": "2124",
+      "title": "Check if All A's Appears Before All B's",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/2124. Check if All A's Appears Before All B's.py"
+    },
+    {
+      "id": "2160",
+      "title": "Minimum Sum of Four Digit Number After Splitting Digits",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/2160. Minimum Sum of Four Digit Number After Splitting Digits.py"
+    },
+    {
+      "id": "2418",
+      "title": "Sort the People",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/2418. Sort the People.py"
+    },
+    {
+      "id": "2441",
+      "title": "Largest Positive Integer That Exists With Its Negative",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/2441. Largest Positive Integer That Exists With Its Negative.py"
+    },
+    {
+      "id": "2578",
+      "title": "Split With Minimum Sum",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/2578. Split With Minimum Sum.py"
+    },
+    {
+      "id": "258",
+      "title": "Add Digits",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/258. Add Digits.py"
+    },
+    {
+      "id": "263",
+      "title": "Ugly Number",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/263. Ugly Number.py"
+    },
+    {
+      "id": "2769",
+      "title": "Find the Maximum Achievable Number",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/2769. Find the Maximum Achievable Number.py"
+    },
+    {
+      "id": "2778",
+      "title": "Sum of Squares of Special Elements",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/2778. Sum of Squares of Special Elements .py"
+    },
+    {
+      "id": "2913",
+      "title": "Subarrays Distinct Element Sum of Squares I",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/2913. Subarrays Distinct Element Sum of Squares I.py"
+    },
+    {
+      "id": "292",
+      "title": "Nim Game",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/292. Nim Game.py"
+    },
+    {
+      "id": "2951",
+      "title": "Find the Peaks",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/2951. Find the Peaks.py"
+    },
+    {
+      "id": "2965",
+      "title": "Find Missing and Repeated Values",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/2965. Find Missing and Repeated Values.py"
+    },
+    {
+      "id": "3014",
+      "title": "Minimum Number of Pushes to Type Word I",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3014. Minimum Number of Pushes to Type Word I.py"
+    },
+    {
+      "id": "3069",
+      "title": "Distribute Elements Into Two Arrays I",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3069. Distribute Elements Into Two Arrays I.py"
+    },
+    {
+      "id": "3194",
+      "title": "Minimum Average of Smallest and Largest Elements",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3194. Minimum Average of Smallest and Largest Elements.py"
+    },
+    {
+      "id": "326",
+      "title": "Power of Three",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/326. Power of Three.py"
+    },
+    {
+      "id": "3345",
+      "title": "Smallest Divisible Digit Product I",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3345. Smallest Divisible Digit Product I.py"
+    },
+    {
+      "id": "3360",
+      "title": "Stone Removal Game",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3360. Stone Removal Game.py"
+    },
+    {
+      "id": "342",
+      "title": "Power of Four",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/342. Power of Four.py"
+    },
+    {
+      "id": "3467",
+      "title": "Transform Array by Parity",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3467. Transform Array by Parity.py"
+    },
+    {
+      "id": "3483",
+      "title": "Unique 3-Digit Even Numbers",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3483. Unique 3-Digit Even Numbers.py"
+    },
+    {
+      "id": "349",
+      "title": "Intersection of Two Arrays",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/349. Intersection of Two Arrays.py"
+    },
+    {
+      "id": "3492",
+      "title": "Maximum Containers on a Ship",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3492. Maximum Containers on a Ship.py"
+    },
+    {
+      "id": "3498",
+      "title": "Reverse Degree of a String",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3498. Reverse Degree of a String.py"
+    },
+    {
+      "id": "3512",
+      "title": "Minimum Operations to Make Array Sum Divisible by K",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3512. Minimum Operations to Make Array Sum Divisible by K.py"
+    },
+    {
+      "id": "3536",
+      "title": "Maximum Product of Two Digits",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3536. Maximum Product of Two Digits.py"
+    },
+    {
+      "id": "3550",
+      "title": "Smallest Index With Digit Sum Equal to Index",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3550. Smallest Index With Digit Sum Equal to Index.py"
+    },
+    {
+      "id": "3622",
+      "title": "Check Divisibility by Digit Sum and Product",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3622. Check Divisibility by Digit Sum and Product.py"
+    },
+    {
+      "id": "3658",
+      "title": "GCD of Odd and Even Sums",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3658. GCD of Odd and Even Sums.py"
+    },
+    {
+      "id": "367",
+      "title": "Valid Perfect Square",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/367. Valid Perfect Square.py"
+    },
+    {
+      "id": "3684",
+      "title": "Maximize Sum of At Most K Distinct Elements",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3684. Maximize Sum of At Most K Distinct Elements.py"
+    },
+    {
+      "id": "3718",
+      "title": "Smallest Missing Multiple of K",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3718. Smallest Missing Multiple of K.py"
+    },
+    {
+      "id": "3731",
+      "title": "Find Missing Elements",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3731. Find Missing Elements.py"
+    },
+    {
+      "id": "3774",
+      "title": "Absolute Difference Between Maximum and Minimum K Elements",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3774. Absolute Difference Between Maximum and Minimum K Elements.py"
+    },
+    {
+      "id": "3903",
+      "title": "Smallest Stable Index I",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3903. Smallest Stable Index I.py"
+    },
+    {
+      "id": "3904",
+      "title": "Smallest Stable Index II",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3904. Smallest Stable Index II.py"
+    },
+    {
+      "id": "3959",
+      "title": "Check Good Integer",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3959. Check Good Integer.py"
+    },
+    {
+      "id": "3963",
+      "title": "Create Grid With Exactly One Path",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3963. Create Grid With Exactly One Path.py"
+    },
+    {
+      "id": "3992",
+      "title": "Rearrange String to Avoid Character Pair",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3992. Rearrange String to Avoid Character Pair.py"
+    },
+    {
+      "id": "415",
+      "title": "Add Strings",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/415. Add Strings.py"
+    },
+    {
+      "id": "441",
+      "title": "Arranging Coins",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/441. Arranging Coins.py"
+    },
+    {
+      "id": "451",
+      "title": "Sort Characters By Frequency",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/451. Sort Characters By Frequency.py"
+    },
+    {
+      "id": "500",
+      "title": "Keyboard Row",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/500. Keyboard Row.py"
+    },
+    {
+      "id": "507",
+      "title": "Perfect Number",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/507. Perfect Number.py"
+    },
+    {
+      "id": "509",
+      "title": "Fibonacci Number",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/509. Fibonacci Number.py"
+    },
+    {
+      "id": "520",
+      "title": "Detect Capital",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/520. Detect Capital.py"
+    },
+    {
+      "id": "557",
+      "title": "Reverse Words in a String III",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/557. Reverse Words in a String III.py"
+    },
+    {
+      "id": "561",
+      "title": "Array Partition",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/561. Array Partition.py"
+    },
+    {
+      "id": "575",
+      "title": "Distribute Candies",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/575. Distribute Candies.py"
+    },
+    {
+      "id": "628",
+      "title": "Maximum Product of Three Numbers",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/628. Maximum Product of Three Numbers.py"
+    },
+    {
+      "id": "682",
+      "title": "Baseball Game",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/682. Baseball Game.py"
+    },
+    {
+      "id": "709",
+      "title": "To Lower Case",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/709. To Lower Case.py"
+    },
+    {
+      "id": "728",
+      "title": "Self Dividing Numbers",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/728. Self Dividing Numbers.py"
+    },
+    {
+      "id": "771",
+      "title": "Jewels and Stones",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/771. Jewels and Stones.py"
+    },
+    {
+      "id": "796",
+      "title": "Rotate String",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/796. Rotate String.py"
+    },
+    {
+      "id": "812",
+      "title": "Largest Triangle Area",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/812. Largest Triangle Area.py"
+    },
+    {
+      "id": "83",
+      "title": "Remove Duplicates from Sorted List",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/83. Remove Duplicates from Sorted List.py"
+    },
+    {
+      "id": "884",
+      "title": "Uncommon Words from Two Sentences",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/884. Uncommon Words from Two Sentences.py"
+    },
+    {
+      "id": "888",
+      "title": "Fair Candy Swap",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/888. Fair Candy Swap.py"
+    },
+    {
+      "id": "908",
+      "title": "Smallest Range I",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/908. Smallest Range I.py"
+    },
+    {
+      "id": "917",
+      "title": "Reverse Only Letters",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/917. Reverse Only Letters.py"
+    },
+    {
+      "id": "922",
+      "title": "Sort Array By Parity II",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/922. Sort Array By Parity II.py"
+    },
+    {
+      "id": "94",
+      "title": "Binary Tree Inorder Traversal",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/94. Binary Tree Inorder Traversal.py"
+    },
+    {
+      "id": "961",
+      "title": "N-Repeated Element in Size 2N Array",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/961. N-Repeated Element in Size 2N Array.py"
+    },
+    {
+      "id": "976",
+      "title": "Largest Perimeter Triangle",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/976. Largest Perimeter Triangle.py"
+    },
+    {
+      "id": "997",
+      "title": "Find the Town Judge",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/997. Find the Town Judge.py"
+    },
+    {
+      "id": "",
+      "title": "Delete Greatest Value in Each Row",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/Delete Greatest Value in Each Row.py"
+    },
+    {
+      "id": "12",
+      "title": "Integer to Roman",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/12. Integer to Roman.py"
+    },
+    {
+      "id": "1291",
+      "title": "Sequential Digits",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/1291. Sequential Digits.py"
+    },
+    {
+      "id": "1401",
+      "title": "Circle and Rectangle Overlapping",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/1401. Circle and Rectangle Overlapping.py"
+    },
+    {
+      "id": "1418",
+      "title": "Display Table of Food Orders in a Restaurant",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/1418. Display Table of Food Orders in a Restaurant.py"
+    },
+    {
+      "id": "1561",
+      "title": "Maximum Number of Coins You Can Get",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/1561. Maximum Number of Coins You Can Get.py"
+    },
+    {
+      "id": "209",
+      "title": "Minimum Size Subarray Sum",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/209. Minimum Size Subarray Sum.py"
+    },
+    {
+      "id": "22",
+      "title": "Generate Parentheses",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/22. Generate Parentheses.py"
+    },
+    {
+      "id": "29",
+      "title": "Divide Two Integers",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/29. Divide Two Integers.py"
+    },
+    {
+      "id": "3517",
+      "title": "Smallest Palindromic Rearrangement I",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/3517. Smallest Palindromic Rearrangement I.py"
+    },
+    {
+      "id": "3524",
+      "title": "Find X Value of Array I",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/3524. Find X Value of Array I.py"
+    },
+    {
+      "id": "3727",
+      "title": "Maximum Alternating Sum of Squares",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/3727. Maximum Alternating Sum of Squares.py"
+    },
+    {
+      "id": "3867",
+      "title": "Sum of GCD of Formed Pairs",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/3867. Sum of GCD of Formed Pairs.py"
+    },
+    {
+      "id": "3871",
+      "title": "Count Commas in Range II",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/3871. Count Commas in Range II.py"
+    },
+    {
+      "id": "45",
+      "title": "Jump Game II",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/45. Jump Game II.py"
+    },
+    {
+      "id": "56",
+      "title": "Merge Intervals",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/56. Merge Intervals.py"
+    },
+    {
+      "id": "678",
+      "title": "Valid Parenthesis String",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/678. Valid Parenthesis String.py"
+    },
+    {
+      "id": "713",
+      "title": "Subarray Product Less Than K",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/713. Subarray Product Less Than K.py"
+    },
+    {
+      "id": "78",
+      "title": "Subsets",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/78. Subsets.py"
+    },
+    {
+      "id": "8",
+      "title": "String to Integer (atoi)",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/8. String to Integer (atoi).py"
+    },
+    {
+      "id": "856",
+      "title": "Score of Parentheses",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/856. Score of Parentheses.py"
+    },
+    {
+      "id": "921",
+      "title": "Minimum Add to Make Parentheses Valid",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/921. Minimum Add to Make Parentheses Valid.py"
+    },
+    {
+      "id": "115",
+      "title": "Distinct Subsequences",
+      "language": "Python3",
+      "difficulty": "Hard",
+      "path": "Python3/Hard/115. Distinct Subsequences.py"
+    },
+    {
+      "id": "1872",
+      "title": "Stone Game VIII",
+      "language": "Python3",
+      "difficulty": "Hard",
+      "path": "Python3/Hard/1872. Stone Game VIII.py"
+    },
+    {
+      "id": "3116",
+      "title": "Kth Smallest Amount With Single Denomination Combination",
+      "language": "Python3",
+      "difficulty": "Hard",
+      "path": "Python3/Hard/3116. Kth Smallest Amount With Single Denomination Combination.py"
+    },
+    {
+      "id": "3312",
+      "title": "Sorted GCD Pair Queries",
+      "language": "Python3",
+      "difficulty": "Hard",
+      "path": "Python3/Hard/3312. Sorted GCD Pair Queries.py"
+    },
+    {
+      "id": "940",
+      "title": "Distinct Subsequences II",
+      "language": "Python3",
+      "difficulty": "Hard",
+      "path": "Python3/Hard/940. Distinct Subsequences II.py"
+    },
+    {
+      "id": "992",
+      "title": "Subarrays with K Different Integers",
+      "language": "Python3",
+      "difficulty": "Hard",
+      "path": "Python3/Hard/992. Subarrays with K Different Integers.py"
+    },
+    {
+      "id": "175",
+      "title": "Combine Two Tables",
+      "language": "SQL",
+      "difficulty": "Easy",
+      "path": "SQL/Easy/175. Combine Two Tables.sql"
+    },
+    {
+      "id": "181",
+      "title": "Employees Earning More Than Their Managers",
+      "language": "SQL",
+      "difficulty": "Easy",
+      "path": "SQL/Easy/181. Employees Earning More Than Their Managers.sql"
+    },
+    {
+      "id": "182",
+      "title": "Duplicate Emails",
+      "language": "SQL",
+      "difficulty": "Easy",
+      "path": "SQL/Easy/182. Duplicate Emails.sql"
+    },
+    {
+      "id": "183",
+      "title": "Customers Who Never Order",
+      "language": "SQL",
+      "difficulty": "Easy",
+      "path": "SQL/Easy/183. Customers Who Never Order.sql"
+    },
+    {
+      "id": "196",
+      "title": "Delete Duplicate Emails",
+      "language": "SQL",
+      "difficulty": "Easy",
+      "path": "SQL/Easy/196. Delete Duplicate Emails.sql"
+    },
+    {
+      "id": "1978",
+      "title": "Employees Whose Manager Left the Company",
+      "language": "SQL",
+      "difficulty": "Easy",
+      "path": "SQL/Easy/1978. Employees Whose Manager Left the Company.SQL"
+    },
+    {
+      "id": "Q1",
+      "title": "Customer Placing the Largest Number of Orders",
+      "language": "SQL",
+      "difficulty": "Easy",
+      "path": "SQL/Easy/Q1. Customer Placing the Largest Number of Orders.sql"
+    },
+    {
+      "id": "Q2",
+      "title": "Classes With at Least 5 Students",
+      "language": "SQL",
+      "difficulty": "Easy",
+      "path": "SQL/Easy/Q2. Classes With at Least 5 Students.sql"
+    },
+    {
+      "id": "Q3",
+      "title": "Not Boring Movies",
+      "language": "SQL",
+      "difficulty": "Easy",
+      "path": "SQL/Easy/Q3. Not Boring Movies.sql"
+    },
+    {
+      "id": "Q4",
+      "title": "Find Customer Referee",
+      "language": "SQL",
+      "difficulty": "Easy",
+      "path": "SQL/Easy/Q4. Find Customer Referee.sql"
+    },
+    {
+      "id": "1193",
+      "title": "Monthly Transactions I",
+      "language": "SQL",
+      "difficulty": "Medium",
+      "path": "SQL/Medium/1193. Monthly Transactions I.sql"
+    },
+    {
+      "id": "176",
+      "title": "Second Highest Salary",
+      "language": "SQL",
+      "difficulty": "Medium",
+      "path": "SQL/Medium/176. Second Highest Salary.sql"
+    }
+  ]
+}

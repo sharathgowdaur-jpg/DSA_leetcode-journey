@@ -1,23 +1,23 @@
 <!-- Dynamic Colorful Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=LeetCode%20Solutions&fontSize=48&fontAlignY=38&desc=%F0%9F%9A%80%20Daily%20DSA%20%26%20SQL%20Practice%20by%20Sharath%20U%20R&descFontSize=20&descAlignY=62&descAlign=50" width="100%" alt="LeetCode Solutions Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=LeetCode%20Solutions%20%26%20DSA%20Arena&fontSize=40&fontAlignY=38&desc=%F0%9F%9A%80%20Daily%20DSA%2C%20SQL%20%26%20Interactive%20Gaming%20Arena%20by%20Sharath%20U%20R&descFontSize=18&descAlignY=62&descAlign=50" width="100%" alt="LeetCode Solutions Banner"/>
 </p>
 
 <!-- Profile Intro & Quick Badges -->
 <div align="center">
 
-  <h2>👋 Welcome to My LeetCode Journey!</h2>
+  <h2>👋 Welcome to My LeetCode & DSA Gaming Journey!</h2>
   <p>
-    <b>🎓 AI & Machine Learning Student</b> &nbsp;|&nbsp;
+    <b>🎓 AI & Machine Learning Student</b> &nbsp;|&nbsp; 
     <b>🐍 Python Enthusiast</b> &nbsp;|&nbsp; 
     <b>💡 Data Structures, Algorithms & SQL Explorer</b>
   </p>
 
   <p>
+    <a href="https://sharathgowdaur-jpg.github.io/DSA_leetcode-journey/"><img src="https://img.shields.io/badge/🎮_Play_DSA_Gaming_Arena-Live_Demo-A855F7?style=for-the-badge" alt="Play DSA Gaming Arena"/></a>
     <a href="https://leetcode.com/u/sharath_u_r/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile"/></a>
     <a href="https://github.com/sharathgowdaur-jpg"><img src="https://img.shields.io/badge/GitHub-sharathgowdaur--jpg-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/></a>
-    <img src="https://img.shields.io/badge/Status-Daily%20Grind-00B4D8?style=for-the-badge&logo=statuspage&logoColor=white" alt="Status"/>
-    <img src="https://img.shields.io/badge/Total%20Solved-128%2B-success?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Solved Count"/>
+    <img src="https://img.shields.io/badge/Total%20Solved-136-success?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Solved Count"/>
   </p>
 
   <p>
@@ -34,15 +34,72 @@
 
 ## 📌 Table of Contents
 
+- [🎮 DSA Gaming Arena — Play. Learn. Conquer.](#-dsa-gaming-arena--play-learn-conquer)
 - [📖 About The Repository](#-about-the-repository)
 - [📊 Solved Problems Statistics](#-solved-problems-statistics)
-- [⚡ Live LeetCode Card](#-live-leetcode-card)
 - [🛠️ Languages & Tech Stack](#️-languages--tech-stack)
 - [📂 Repository Structure](#-repository-structure)
 - [📝 File Naming Convention](#-file-naming-convention)
 - [📚 Key Topics Covered](#-key-topics-covered)
 - [🎯 Roadmap & Goals](#-roadmap--goals)
 - [🤝 Connect & Support](#-connect--support)
+
+---
+
+## 🎮 DSA Gaming Arena — Play. Learn. Conquer.
+
+Experience algorithms interactively in the **[DSA Gaming Arena](https://sharathgowdaur-jpg.github.io/DSA_leetcode-journey/)** — a dark neon web arcade featuring **7 playable algorithm games**, live time & space complexity telemetry, and verified repository progression.
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/svg/maze.svg" alt="Algorithm Maze Runner" width="220"/><br/>
+      <b>🧭 Algorithm Maze Runner</b><br/>
+      <sub>BFS, DFS, Dijkstra & Random Maze Gen</sub><br/><br/>
+      <a href="https://sharathgowdaur-jpg.github.io/DSA_leetcode-journey/#game=maze"><img src="https://img.shields.io/badge/▶_Play_Game-00B4D8?style=for-the-badge" alt="Play Maze Runner"/></a>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/svg/sorting.svg" alt="Sorting Battle" width="220"/><br/>
+      <b>📊 Sorting Battle</b><br/>
+      <sub>Bubble, Selection, Insertion, Merge, Quick & Heap</sub><br/><br/>
+      <a href="https://sharathgowdaur-jpg.github.io/DSA_leetcode-journey/#game=sorting"><img src="https://img.shields.io/badge/▶_Play_Game-A855F7?style=for-the-badge" alt="Play Sorting Battle"/></a>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/svg/hanoi.svg" alt="Tower of Hanoi" width="220"/><br/>
+      <b>🗼 Tower of Hanoi</b><br/>
+      <sub>Legal Moves, Recursion Trace & Auto-Solve</sub><br/><br/>
+      <a href="https://sharathgowdaur-jpg.github.io/DSA_leetcode-journey/#game=hanoi"><img src="https://img.shields.io/badge/▶_Play_Game-FBBF24?style=for-the-badge" alt="Play Tower of Hanoi"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/svg/snake.svg" alt="DSA Snake" width="220"/><br/>
+      <b>🐍 DSA Snake</b><br/>
+      <sub>FIFO Queue Mechanics, Keyboard & Mobile Controls</sub><br/><br/>
+      <a href="https://sharathgowdaur-jpg.github.io/DSA_leetcode-journey/#game=snake"><img src="https://img.shields.io/badge/▶_Play_Game-10B981?style=for-the-badge" alt="Play DSA Snake"/></a>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/svg/nqueens.svg" alt="N-Queens Challenge" width="220"/><br/>
+      <b>♛ N-Queens Challenge</b><br/>
+      <sub>Conflict Detection & Backtracking Visualizer</sub><br/><br/>
+      <a href="https://sharathgowdaur-jpg.github.io/DSA_leetcode-journey/#game=nqueens"><img src="https://img.shields.io/badge/▶_Play_Game-A855F7?style=for-the-badge" alt="Play N-Queens"/></a>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/svg/binary-search.svg" alt="Binary Search Treasure Hunt" width="220"/><br/>
+      <b>🔍 Binary Search Treasure Hunt</b><br/>
+      <sub>Range Halving & O(log n) Optimal Bound</sub><br/><br/>
+      <a href="https://sharathgowdaur-jpg.github.io/DSA_leetcode-journey/#game=binary-search"><img src="https://img.shields.io/badge/▶_Play_Game-00B4D8?style=for-the-badge" alt="Play Binary Search"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="3">
+      <img src="assets/svg/warrior.svg" alt="DSA Warrior" width="240"/><br/>
+      <b>⚔️ DSA Warrior — Repo-Synced RPG</b><br/>
+      <sub>Levels, XP, Algorithm Territories & Boss Battles powered by verified repository progress</sub><br/><br/>
+      <a href="https://sharathgowdaur-jpg.github.io/DSA_leetcode-journey/#game=warrior"><img src="https://img.shields.io/badge/⚔️_Enter_Arena-FBBF24?style=for-the-badge" alt="Play DSA Warrior"/></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -63,16 +120,17 @@ This repository documents my daily grind in mastering **Data Structures & Algori
 
 ## 📊 Solved Problems Statistics
 
-> 📌 **Accurate Live Breakdown of Solutions in this Repository** *(Last calculated: Nov 2026)*
+<!-- STATS:START -->
+> 📌 **Accurate Live Breakdown of Solutions in this Repository** *(Auto-verified from repository files)*
 
 <div align="center">
 
 | Difficulty Level | Python3 🐍 | SQL 🗄️ | Combined Solved ⭐ | Distribution 📈 | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| <img src="https://img.shields.io/badge/Easy-00B8A3?style=for-the-badge&logoColor=white" height="24"/> | **91** | **10** | **99** | `77.3%` | 🟢 Mastered |
-| <img src="https://img.shields.io/badge/Medium-FFC01E?style=for-the-badge&logoColor=black" height="24"/> | **21** | **2** | **23** | `18.0%` | 🟡 Active Grind |
-| <img src="https://img.shields.io/badge/Hard-FF375F?style=for-the-badge&logoColor=white" height="24"/> | **6** | **0** | **6** | `4.7%` | 🔴 Leveling Up |
-| 🏆 **Total Problems Solved** | **116** | **12** | **128** | **100%** | 🚀 **Continuous Growth** |
+| <img src="https://img.shields.io/badge/Easy-00B8A3?style=for-the-badge&logoColor=white" height="24"/> | **97** | **10** | **107** | `78.7%` | 🟢 Mastered |
+| <img src="https://img.shields.io/badge/Medium-FFC01E?style=for-the-badge&logoColor=black" height="24"/> | **21** | **2** | **23** | `16.9%` | 🟡 Active Grind |
+| <img src="https://img.shields.io/badge/Hard-FF375F?style=for-the-badge&logoColor=white" height="24"/> | **6** | **0** | **6** | `4.4%` | 🔴 Leveling Up |
+| 🏆 **Total Problems Solved** | **124** | **12** | **136** | **100%** | 🚀 **Continuous Growth** |
 
 </div>
 
@@ -81,20 +139,11 @@ This repository documents my daily grind in mastering **Data Structures & Algori
 ### 🎯 Visual Progress Breakdown
 
 ```text
-🟢 Easy    [██████████████████████████████████████░░░░░░░░░░] 99 / 128 (77.3%)
-🟡 Medium  [█████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 23 / 128 (18.0%)
-🔴 Hard    [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]  6 / 128 ( 4.7%)
+🟢 Easy    [███████████████████████████████████░░░░░░░░░] 107 / 136 (78.7%)
+🟡 Medium  [███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]  23 / 136 (16.9%)
+🔴 Hard    [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]   6 / 136 ( 4.4%)
 ```
-
----
-
-## ⚡ Live LeetCode Card
-
-<p align="center">
-  <a href="https://leetcode.com/u/sharath_u_r/">
-    <img src="https://leetcard.jacoblin.cool/sharath_u_r?theme=dark&font=Karma&ext=activity" alt="Sharath's LeetCode Stats" width="520px" />
-  </a>
-</p>
+<!-- STATS:END -->
 
 ---
 
@@ -105,7 +154,7 @@ This repository documents my daily grind in mastering **Data Structures & Algori
     <td align="center" width="50%">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="48" height="48" alt="Python3"/>
       <h3>Python 3</h3>
-      <p><b>116 Solutions</b></p>
+      <p><b>124 Solutions</b></p>
       <p>Data Structures, Dynamic Programming, Recursion, Two Pointers, Trees & Graphs</p>
     </td>
     <td align="center" width="50%">
@@ -121,43 +170,23 @@ This repository documents my daily grind in mastering **Data Structures & Algori
 
 ## 📂 Repository Structure
 
-The repository is logically organized by **Language** and **Difficulty**, making navigation effortless:
+The repository is logically organized by **Language**, **Difficulty**, and the **DSA Gaming Arena**:
 
 ```text
-Daily-leetcode/
+DSA_leetcode-journey/
 │
 ├── 🐍 Python3/
-│   ├── 🟢 Easy/                 # 91 Solutions
-│   │   ├── 14. Longest Common Prefix.py
-│   │   ├── 100. Same Tree.py
-│   │   ├── 101. Symmetric Tree.py
-│   │   ├── 1108. Defanging an IP Address.py
-│   │   └── ...
+│   ├── 🟢 Easy/                 # 97 Solutions
 │   ├── 🟡 Medium/               # 21 Solutions
-│   │   ├── 12. Integer to Roman.py
-│   │   ├── 22. Generate Parentheses.py
-│   │   ├── 56. Merge Intervals.py
-│   │   ├── 678. Valid Parenthesis String.py
-│   │   └── ...
 │   └── 🔴 Hard/                 # 6 Solutions
-│       ├── 115. Distinct Subsequences.py
-│       ├── 940. Distinct Subsequences II.py
-│       ├── 992. Subarrays with K Different Integers.py
-│       ├── 1872. Stone Game VIII.py
-│       ├── 3116. Kth Smallest Amount With Single Denomination Combination.py
-│       └── 3312. Sorted GCD Pair Queries.py
 │
 ├── 🗄️ SQL/
 │   ├── 🟢 Easy/                 # 10 Solutions
-│   │   ├── 175. Combine Two Tables.sql
-│   │   ├── 181. Employees Earning More Than Their Managers.sql
-│   │   ├── 182. Duplicate Emails.sql
-│   │   ├── 183. Customers Who Never Order.sql
-│   │   └── ...
 │   └── 🟡 Medium/               # 2 Solutions
-│       ├── 176. Second Highest Salary.sql
-│       └── 1193. Monthly Transactions I.sql
 │
+├── 🎮 assets/                   # DSA Gaming Arena Styles, Scripts, SVGs & Verified Stats
+├── 🔧 scripts/                  # Automated Repo Statistics Calculator
+├── 🌐 index.html                # DSA Gaming Arena Entry Point (GitHub Pages)
 └── 📄 README.md                 # Project Documentation & Live Metrics
 ```
 
@@ -216,9 +245,9 @@ Every file adheres to a clean, standardized naming structure matching LeetCode p
 
 - [x] **Milestone 1:** Solve 100+ LeetCode problems consistently
 - [x] **Milestone 2:** Expand problem-solving to SQL database challenges
-- [ ] **Milestone 3:** Cross 150+ solved problems with deep Medium coverage
-- [ ] **Milestone 4:** Deep-dive into Advanced Graph Theory & Dynamic Programming
-- [ ] **Milestone 5:** Compete regularly in weekly LeetCode contests
+- [x] **Milestone 3:** Launch interactive **DSA Gaming Arena** on GitHub Pages
+- [ ] **Milestone 4:** Cross 150+ solved problems with deep Medium coverage
+- [ ] **Milestone 5:** Deep-dive into Advanced Graph Theory & Dynamic Programming
 
 ---
 
@@ -234,6 +263,10 @@ Every file adheres to a clean, standardized naming structure matching LeetCode p
   &nbsp;
   <a href="https://leetcode.com/u/sharath_u_r/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
+  &nbsp;
+  <a href="https://sharathgowdaur-jpg.github.io/DSA_leetcode-journey/">
+    <img src="https://img.shields.io/badge/DSA_Gaming_Arena-Play_Now-A855F7?style=for-the-badge" alt="DSA Gaming Arena"/>
   </a>
 
   <br/><br/>
