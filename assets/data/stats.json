@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T17:47:33Z",
+  "generatedAt": "2026-12-06T15:23:18Z",
   "python3": {
-    "Easy": 97,
+    "Easy": 100,
     "Medium": 21,
     "Hard": 6
   },
@@ -11,17 +11,17 @@
     "Hard": 0
   },
   "totals": {
-    "python3": 124,
+    "python3": 127,
     "sql": 12,
-    "easy": 107,
+    "easy": 110,
     "medium": 23,
     "hard": 6,
-    "all": 136
+    "all": 139
   },
   "percentages": {
-    "easy": 78.7,
-    "medium": 16.9,
-    "hard": 4.4
+    "easy": 79.1,
+    "medium": 16.5,
+    "hard": 4.3
   },
   "problems": [
     {
@@ -121,6 +121,20 @@
       "language": "Python3",
       "difficulty": "Easy",
       "path": "Python3/Easy/1331. Rank Transform of an Array.py"
+    },
+    {
+      "id": "1356",
+      "title": "Sort Integers by The Number of 1 Bits",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1356. Sort Integers by The Number of 1 Bits.py"
+    },
+    {
+      "id": "1385",
+      "title": "Find the Distance Value Between Two Arrays",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1385. Find the Distance Value Between Two Arrays.py"
     },
     {
       "id": "14",
@@ -471,6 +485,13 @@
       "language": "Python3",
       "difficulty": "Easy",
       "path": "Python3/Easy/3774. Absolute Difference Between Maximum and Minimum K Elements.py"
+    },
+    {
+      "id": "3884",
+      "title": "First Matching Character From Both Ends",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3884. First Matching Character From Both Ends.py"
     },
     {
       "id": "3903",
