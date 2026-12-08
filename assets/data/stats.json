@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T15:23:53Z",
+  "generatedAt": "2026-12-07T18:07:50Z",
   "python3": {
-    "Easy": 100,
+    "Easy": 101,
     "Medium": 21,
     "Hard": 6
   },
@@ -11,16 +11,16 @@
     "Hard": 0
   },
   "totals": {
-    "python3": 127,
+    "python3": 128,
     "sql": 12,
-    "easy": 110,
+    "easy": 111,
     "medium": 23,
     "hard": 6,
-    "all": 139
+    "all": 140
   },
   "percentages": {
-    "easy": 79.1,
-    "medium": 16.5,
+    "easy": 79.3,
+    "medium": 16.4,
     "hard": 4.3
   },
   "problems": [
@@ -170,6 +170,13 @@
       "language": "Python3",
       "difficulty": "Easy",
       "path": "Python3/Easy/1614. Maximum Nesting Depth of the Parentheses.py"
+    },
+    {
+      "id": "1636",
+      "title": "Sort Array by Increasing Frequency",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1636. Sort Array by Increasing Frequency.py"
     },
     {
       "id": "1700",
