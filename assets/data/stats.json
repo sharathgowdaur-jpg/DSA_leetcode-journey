@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T17:40:09Z",
+  "generatedAt": "2026-12-09T18:05:18Z",
   "python3": {
-    "Easy": 102,
+    "Easy": 103,
     "Medium": 21,
     "Hard": 6
   },
@@ -11,17 +11,17 @@
     "Hard": 0
   },
   "totals": {
-    "python3": 129,
+    "python3": 130,
     "sql": 12,
-    "easy": 112,
+    "easy": 113,
     "medium": 23,
     "hard": 6,
-    "all": 141
+    "all": 142
   },
   "percentages": {
-    "easy": 79.4,
-    "medium": 16.3,
-    "hard": 4.3
+    "easy": 79.6,
+    "medium": 16.2,
+    "hard": 4.2
   },
   "problems": [
     {
@@ -541,6 +541,13 @@
       "language": "Python3",
       "difficulty": "Easy",
       "path": "Python3/Easy/3992. Rearrange String to Avoid Character Pair.py"
+    },
+    {
+      "id": "4065",
+      "title": "Rearrange Array by Removing Distinct Values",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/4065. Rearrange Array by Removing Distinct Values.py"
     },
     {
       "id": "415",
