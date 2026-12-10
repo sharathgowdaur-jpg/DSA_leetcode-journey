@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T18:05:18Z",
+  "generatedAt": "2026-12-10T12:50:39Z",
   "python3": {
-    "Easy": 103,
+    "Easy": 104,
     "Medium": 21,
     "Hard": 6
   },
@@ -11,16 +11,16 @@
     "Hard": 0
   },
   "totals": {
-    "python3": 130,
+    "python3": 131,
     "sql": 12,
-    "easy": 113,
+    "easy": 114,
     "medium": 23,
     "hard": 6,
-    "all": 142
+    "all": 143
   },
   "percentages": {
-    "easy": 79.6,
-    "medium": 16.2,
+    "easy": 79.7,
+    "medium": 16.1,
     "hard": 4.2
   },
   "problems": [
@@ -492,6 +492,13 @@
       "language": "Python3",
       "difficulty": "Easy",
       "path": "Python3/Easy/3731. Find Missing Elements.py"
+    },
+    {
+      "id": "3745",
+      "title": "Maximize Expression of Three Elements",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3745. Maximize Expression of Three Elements.py"
     },
     {
       "id": "3774",
