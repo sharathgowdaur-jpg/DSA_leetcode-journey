@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T12:50:39Z",
+  "generatedAt": "2026-12-11T19:22:03Z",
   "python3": {
-    "Easy": 104,
+    "Easy": 105,
     "Medium": 21,
     "Hard": 6
   },
@@ -11,16 +11,16 @@
     "Hard": 0
   },
   "totals": {
-    "python3": 131,
+    "python3": 132,
     "sql": 12,
-    "easy": 114,
+    "easy": 115,
     "medium": 23,
     "hard": 6,
-    "all": 143
+    "all": 144
   },
   "percentages": {
-    "easy": 79.7,
-    "medium": 16.1,
+    "easy": 79.9,
+    "medium": 16.0,
     "hard": 4.2
   },
   "problems": [
@@ -93,6 +93,13 @@
       "language": "Python3",
       "difficulty": "Easy",
       "path": "Python3/Easy/119. Pascal's Triangle II.py"
+    },
+    {
+      "id": "1221",
+      "title": "Split a String in Balanced Strings",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1221. Split a String in Balanced Strings.py"
     },
     {
       "id": "1232",
