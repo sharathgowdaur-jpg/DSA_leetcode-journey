@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T19:22:03Z",
+  "generatedAt": "2026-12-12T12:01:45Z",
   "python3": {
-    "Easy": 105,
+    "Easy": 106,
     "Medium": 21,
     "Hard": 6
   },
@@ -11,17 +11,17 @@
     "Hard": 0
   },
   "totals": {
-    "python3": 132,
+    "python3": 133,
     "sql": 12,
-    "easy": 115,
+    "easy": 116,
     "medium": 23,
     "hard": 6,
-    "all": 144
+    "all": 145
   },
   "percentages": {
-    "easy": 79.9,
-    "medium": 16.0,
-    "hard": 4.2
+    "easy": 80.0,
+    "medium": 15.9,
+    "hard": 4.1
   },
   "problems": [
     {
@@ -499,6 +499,13 @@
       "language": "Python3",
       "difficulty": "Easy",
       "path": "Python3/Easy/3731. Find Missing Elements.py"
+    },
+    {
+      "id": "3732",
+      "title": "Maximum Product of Three Elements After One Replacement",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3732. Maximum Product of Three Elements After One Replacement.py"
     },
     {
       "id": "3745",
