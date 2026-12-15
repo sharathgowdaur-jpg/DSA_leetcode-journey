@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T18:03:39Z",
+  "generatedAt": "2026-12-15T17:23:26Z",
   "python3": {
-    "Easy": 108,
+    "Easy": 109,
     "Medium": 21,
     "Hard": 6
   },
@@ -11,16 +11,16 @@
     "Hard": 0
   },
   "totals": {
-    "python3": 135,
+    "python3": 136,
     "sql": 12,
-    "easy": 118,
+    "easy": 119,
     "medium": 23,
     "hard": 6,
-    "all": 147
+    "all": 148
   },
   "percentages": {
-    "easy": 80.3,
-    "medium": 15.6,
+    "easy": 80.4,
+    "medium": 15.5,
     "hard": 4.1
   },
   "problems": [
@@ -373,6 +373,13 @@
       "language": "Python3",
       "difficulty": "Easy",
       "path": "Python3/Easy/3014. Minimum Number of Pushes to Type Word I.py"
+    },
+    {
+      "id": "3024",
+      "title": "Type of Triangle",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3024. Type of Triangle.py"
     },
     {
       "id": "3069",
