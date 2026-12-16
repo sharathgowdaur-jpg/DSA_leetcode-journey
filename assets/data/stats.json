@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T17:23:26Z",
+  "generatedAt": "2026-12-16T17:39:24Z",
   "python3": {
-    "Easy": 109,
+    "Easy": 110,
     "Medium": 21,
     "Hard": 6
   },
@@ -11,17 +11,17 @@
     "Hard": 0
   },
   "totals": {
-    "python3": 136,
+    "python3": 137,
     "sql": 12,
-    "easy": 119,
+    "easy": 120,
     "medium": 23,
     "hard": 6,
-    "all": 148
+    "all": 149
   },
   "percentages": {
-    "easy": 80.4,
-    "medium": 15.5,
-    "hard": 4.1
+    "easy": 80.5,
+    "medium": 15.4,
+    "hard": 4.0
   },
   "problems": [
     {
@@ -254,6 +254,13 @@
       "language": "Python3",
       "difficulty": "Easy",
       "path": "Python3/Easy/1979. Find Greatest Common Divisor of Array.py"
+    },
+    {
+      "id": "2037",
+      "title": "Minimum Number of Moves to Seat Everyone",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/2037. Minimum Number of Moves to Seat Everyone.py"
     },
     {
       "id": "2089",
