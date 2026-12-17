@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T17:39:24Z",
+  "generatedAt": "2026-12-17T08:03:53Z",
   "python3": {
-    "Easy": 110,
+    "Easy": 111,
     "Medium": 21,
     "Hard": 6
   },
@@ -11,16 +11,16 @@
     "Hard": 0
   },
   "totals": {
-    "python3": 137,
+    "python3": 138,
     "sql": 12,
-    "easy": 120,
+    "easy": 121,
     "medium": 23,
     "hard": 6,
-    "all": 149
+    "all": 150
   },
   "percentages": {
-    "easy": 80.5,
-    "medium": 15.4,
+    "easy": 80.7,
+    "medium": 15.3,
     "hard": 4.0
   },
   "problems": [
@@ -373,6 +373,13 @@
       "language": "Python3",
       "difficulty": "Easy",
       "path": "Python3/Easy/2965. Find Missing and Repeated Values.py"
+    },
+    {
+      "id": "2974",
+      "title": "Minimum Number Game",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/2974. Minimum Number Game.py"
     },
     {
       "id": "3014",
