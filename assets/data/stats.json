@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T08:03:53Z",
+  "generatedAt": "2026-12-18T17:39:16Z",
   "python3": {
-    "Easy": 111,
+    "Easy": 112,
     "Medium": 21,
     "Hard": 6
   },
@@ -11,16 +11,16 @@
     "Hard": 0
   },
   "totals": {
-    "python3": 138,
+    "python3": 139,
     "sql": 12,
-    "easy": 121,
+    "easy": 122,
     "medium": 23,
     "hard": 6,
-    "all": 150
+    "all": 151
   },
   "percentages": {
-    "easy": 80.7,
-    "medium": 15.3,
+    "easy": 80.8,
+    "medium": 15.2,
     "hard": 4.0
   },
   "problems": [
@@ -310,6 +310,13 @@
       "language": "Python3",
       "difficulty": "Easy",
       "path": "Python3/Easy/2441. Largest Positive Integer That Exists With Its Negative.py"
+    },
+    {
+      "id": "2500",
+      "title": "Delete Greatest Value in Each Row",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/2500. Delete Greatest Value in Each Row.py"
     },
     {
       "id": "2578",
@@ -711,6 +718,13 @@
       "path": "Python3/Easy/771. Jewels and Stones.py"
     },
     {
+      "id": "791",
+      "title": "Custom Sort String",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/791. Custom Sort String.py"
+    },
+    {
       "id": "796",
       "title": "Rotate String",
       "language": "Python3",
@@ -793,13 +807,6 @@
       "language": "Python3",
       "difficulty": "Easy",
       "path": "Python3/Easy/997. Find the Town Judge.py"
-    },
-    {
-      "id": "",
-      "title": "Delete Greatest Value in Each Row",
-      "language": "Python3",
-      "difficulty": "Easy",
-      "path": "Python3/Easy/Delete Greatest Value in Each Row.py"
     },
     {
       "id": "12",
