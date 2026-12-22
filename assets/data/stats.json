@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T16:18:14Z",
+  "generatedAt": "2026-12-22T18:28:04Z",
   "python3": {
-    "Easy": 115,
+    "Easy": 116,
     "Medium": 21,
     "Hard": 6
   },
@@ -11,16 +11,16 @@
     "Hard": 0
   },
   "totals": {
-    "python3": 142,
+    "python3": 143,
     "sql": 12,
-    "easy": 125,
+    "easy": 126,
     "medium": 23,
     "hard": 6,
-    "all": 154
+    "all": 155
   },
   "percentages": {
-    "easy": 81.2,
-    "medium": 14.9,
+    "easy": 81.3,
+    "medium": 14.8,
     "hard": 3.9
   },
   "problems": [
@@ -513,6 +513,13 @@
       "language": "Python3",
       "difficulty": "Easy",
       "path": "Python3/Easy/3536. Maximum Product of Two Digits.py"
+    },
+    {
+      "id": "3545",
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/3545. Minimum Deletions for At Most K Distinct Characters.py"
     },
     {
       "id": "3550",
