@@ -127,9 +127,9 @@ This repository documents my daily grind in mastering **Data Structures & Algori
 
 | Difficulty Level | Python3 🐍 | SQL 🗄️ | Combined Solved ⭐ | Distribution 📈 | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| <img src="https://img.shields.io/badge/Easy-00B8A3?style=for-the-badge&logoColor=white" height="24"/> | **118** | **10** | **128** | `81.5%` | 🟢 Mastered |
-| <img src="https://img.shields.io/badge/Medium-FFC01E?style=for-the-badge&logoColor=black" height="24"/> | **21** | **2** | **23** | `14.6%` | 🟡 Active Grind |
-| <img src="https://img.shields.io/badge/Hard-FF375F?style=for-the-badge&logoColor=white" height="24"/> | **6** | **0** | **6** | `3.8%` | 🔴 Leveling Up |
+| <img src="https://img.shields.io/badge/Easy-00B8A3?style=for-the-badge&logoColor=white" height="24"/> | **116** | **10** | **126** | `80.3%` | 🟢 Mastered |
+| <img src="https://img.shields.io/badge/Medium-FFC01E?style=for-the-badge&logoColor=black" height="24"/> | **22** | **2** | **24** | `15.3%` | 🟡 Active Grind |
+| <img src="https://img.shields.io/badge/Hard-FF375F?style=for-the-badge&logoColor=white" height="24"/> | **7** | **0** | **7** | `4.5%` | 🔴 Leveling Up |
 | 🏆 **Total Problems Solved** | **145** | **12** | **157** | **100%** | 🚀 **Continuous Growth** |
 
 </div>
@@ -139,9 +139,9 @@ This repository documents my daily grind in mastering **Data Structures & Algori
 ### 🎯 Visual Progress Breakdown
 
 ```text
-🟢 Easy    [████████████████████████████████████░░░░░░░░] 128 / 157 (81.5%)
-🟡 Medium  [██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]  23 / 157 (14.6%)
-🔴 Hard    [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]   6 / 157 ( 3.8%)
+🟢 Easy    [███████████████████████████████████░░░░░░░░░] 126 / 157 (80.3%)
+🟡 Medium  [███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]  24 / 157 (15.3%)
+🔴 Hard    [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]   7 / 157 ( 4.5%)
 ```
 <!-- STATS:END -->
 

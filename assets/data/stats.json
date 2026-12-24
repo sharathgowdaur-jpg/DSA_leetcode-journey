@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T15:21:59Z",
+  "generatedAt": "2026-12-24T15:43:04Z",
   "python3": {
-    "Easy": 118,
-    "Medium": 21,
-    "Hard": 6
+    "Easy": 116,
+    "Medium": 22,
+    "Hard": 7
   },
   "sql": {
     "Easy": 10,
@@ -13,15 +13,15 @@
   "totals": {
     "python3": 145,
     "sql": 12,
-    "easy": 128,
-    "medium": 23,
-    "hard": 6,
+    "easy": 126,
+    "medium": 24,
+    "hard": 7,
     "all": 157
   },
   "percentages": {
-    "easy": 81.5,
-    "medium": 14.6,
-    "hard": 3.8
+    "easy": 80.3,
+    "medium": 15.3,
+    "hard": 4.5
   },
   "problems": [
     {
@@ -305,13 +305,6 @@
       "path": "Python3/Easy/2160. Minimum Sum of Four Digit Number After Splitting Digits.py"
     },
     {
-      "id": "2262",
-      "title": "Total Appeal of A String",
-      "language": "Python3",
-      "difficulty": "Easy",
-      "path": "Python3/Easy/2262. Total Appeal of A String.py"
-    },
-    {
       "id": "2357",
       "title": "Make Array Zero by Subtracting Equal Amounts",
       "language": "Python3",
@@ -436,13 +429,6 @@
       "language": "Python3",
       "difficulty": "Easy",
       "path": "Python3/Easy/3069. Distribute Elements Into Two Arrays I.py"
-    },
-    {
-      "id": "319",
-      "title": "Bulb Switcher",
-      "language": "Python3",
-      "difficulty": "Easy",
-      "path": "Python3/Easy/319. Bulb Switcher.py"
     },
     {
       "id": "3194",
@@ -907,6 +893,13 @@
       "path": "Python3/Medium/29. Divide Two Integers.py"
     },
     {
+      "id": "319",
+      "title": "Bulb Switcher",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/319. Bulb Switcher.py"
+    },
+    {
       "id": "3517",
       "title": "Smallest Palindromic Rearrangement I",
       "language": "Python3",
@@ -1010,6 +1003,13 @@
       "language": "Python3",
       "difficulty": "Hard",
       "path": "Python3/Hard/1872. Stone Game VIII.py"
+    },
+    {
+      "id": "2262",
+      "title": "Total Appeal of A String",
+      "language": "Python3",
+      "difficulty": "Hard",
+      "path": "Python3/Hard/2262. Total Appeal of A String.py"
     },
     {
       "id": "3116",
