@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T15:43:04Z",
+  "generatedAt": "2026-12-25T16:39:40Z",
   "python3": {
     "Easy": 116,
-    "Medium": 22,
+    "Medium": 23,
     "Hard": 7
   },
   "sql": {
@@ -11,17 +11,17 @@
     "Hard": 0
   },
   "totals": {
-    "python3": 145,
+    "python3": 146,
     "sql": 12,
     "easy": 126,
-    "medium": 24,
+    "medium": 25,
     "hard": 7,
-    "all": 157
+    "all": 158
   },
   "percentages": {
-    "easy": 80.3,
-    "medium": 15.3,
-    "hard": 4.5
+    "easy": 79.7,
+    "medium": 15.8,
+    "hard": 4.4
   },
   "problems": [
     {
@@ -947,6 +947,13 @@
       "language": "Python3",
       "difficulty": "Medium",
       "path": "Python3/Medium/56. Merge Intervals.py"
+    },
+    {
+      "id": "672",
+      "title": "Bulb Switcher II",
+      "language": "Python3",
+      "difficulty": "Medium",
+      "path": "Python3/Medium/672. Bulb Switcher II.py"
     },
     {
       "id": "678",
