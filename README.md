@@ -17,7 +17,7 @@
     <a href="https://sharathgowdaur-jpg.github.io/DSA_leetcode-journey/"><img src="https://img.shields.io/badge/🎮_Play_DSA_Gaming_Arena-Live_Demo-A855F7?style=for-the-badge" alt="Play DSA Gaming Arena"/></a>
     <a href="https://leetcode.com/u/sharath_u_r/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile"/></a>
     <a href="https://github.com/sharathgowdaur-jpg"><img src="https://img.shields.io/badge/GitHub-sharathgowdaur--jpg-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/></a>
-    <img src="https://img.shields.io/badge/Total%20Solved-158-success?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Solved Count"/>
+    <img src="https://img.shields.io/badge/Total%20Solved-159-success?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Solved Count"/>
   </p>
 
   <p>
@@ -127,10 +127,10 @@ This repository documents my daily grind in mastering **Data Structures & Algori
 
 | Difficulty Level | Python3 🐍 | SQL 🗄️ | Combined Solved ⭐ | Distribution 📈 | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| <img src="https://img.shields.io/badge/Easy-00B8A3?style=for-the-badge&logoColor=white" height="24"/> | **116** | **10** | **126** | `79.7%` | 🟢 Mastered |
-| <img src="https://img.shields.io/badge/Medium-FFC01E?style=for-the-badge&logoColor=black" height="24"/> | **23** | **2** | **25** | `15.8%` | 🟡 Active Grind |
+| <img src="https://img.shields.io/badge/Easy-00B8A3?style=for-the-badge&logoColor=white" height="24"/> | **117** | **10** | **127** | `79.9%` | 🟢 Mastered |
+| <img src="https://img.shields.io/badge/Medium-FFC01E?style=for-the-badge&logoColor=black" height="24"/> | **23** | **2** | **25** | `15.7%` | 🟡 Active Grind |
 | <img src="https://img.shields.io/badge/Hard-FF375F?style=for-the-badge&logoColor=white" height="24"/> | **7** | **0** | **7** | `4.4%` | 🔴 Leveling Up |
-| 🏆 **Total Problems Solved** | **146** | **12** | **158** | **100%** | 🚀 **Continuous Growth** |
+| 🏆 **Total Problems Solved** | **147** | **12** | **159** | **100%** | 🚀 **Continuous Growth** |
 
 </div>
 
@@ -139,9 +139,9 @@ This repository documents my daily grind in mastering **Data Structures & Algori
 ### 🎯 Visual Progress Breakdown
 
 ```text
-🟢 Easy    [███████████████████████████████████░░░░░░░░░] 126 / 158 (79.7%)
-🟡 Medium  [███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]  25 / 158 (15.8%)
-🔴 Hard    [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]   7 / 158 ( 4.4%)
+🟢 Easy    [███████████████████████████████████░░░░░░░░░] 127 / 159 (79.9%)
+🟡 Medium  [███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]  25 / 159 (15.7%)
+🔴 Hard    [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]   7 / 159 ( 4.4%)
 ```
 <!-- STATS:END -->
 
