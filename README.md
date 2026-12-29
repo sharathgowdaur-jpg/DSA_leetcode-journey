@@ -17,7 +17,7 @@
     <a href="https://sharathgowdaur-jpg.github.io/DSA_leetcode-journey/"><img src="https://img.shields.io/badge/🎮_Play_DSA_Gaming_Arena-Live_Demo-A855F7?style=for-the-badge" alt="Play DSA Gaming Arena"/></a>
     <a href="https://leetcode.com/u/sharath_u_r/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile"/></a>
     <a href="https://github.com/sharathgowdaur-jpg"><img src="https://img.shields.io/badge/GitHub-sharathgowdaur--jpg-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/></a>
-    <img src="https://img.shields.io/badge/Total%20Solved-161-success?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Solved Count"/>
+    <img src="https://img.shields.io/badge/Total%20Solved-162-success?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Solved Count"/>
   </p>
 
   <p>
@@ -127,10 +127,10 @@ This repository documents my daily grind in mastering **Data Structures & Algori
 
 | Difficulty Level | Python3 🐍 | SQL 🗄️ | Combined Solved ⭐ | Distribution 📈 | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| <img src="https://img.shields.io/badge/Easy-00B8A3?style=for-the-badge&logoColor=white" height="24"/> | **118** | **10** | **128** | `79.5%` | 🟢 Mastered |
-| <img src="https://img.shields.io/badge/Medium-FFC01E?style=for-the-badge&logoColor=black" height="24"/> | **24** | **2** | **26** | `16.1%` | 🟡 Active Grind |
-| <img src="https://img.shields.io/badge/Hard-FF375F?style=for-the-badge&logoColor=white" height="24"/> | **7** | **0** | **7** | `4.3%` | 🔴 Leveling Up |
-| 🏆 **Total Problems Solved** | **149** | **12** | **161** | **100%** | 🚀 **Continuous Growth** |
+| <img src="https://img.shields.io/badge/Easy-00B8A3?style=for-the-badge&logoColor=white" height="24"/> | **118** | **10** | **128** | `79.0%` | 🟢 Mastered |
+| <img src="https://img.shields.io/badge/Medium-FFC01E?style=for-the-badge&logoColor=black" height="24"/> | **24** | **2** | **26** | `16.0%` | 🟡 Active Grind |
+| <img src="https://img.shields.io/badge/Hard-FF375F?style=for-the-badge&logoColor=white" height="24"/> | **8** | **0** | **8** | `4.9%` | 🔴 Leveling Up |
+| 🏆 **Total Problems Solved** | **150** | **12** | **162** | **100%** | 🚀 **Continuous Growth** |
 
 </div>
 
@@ -139,9 +139,9 @@ This repository documents my daily grind in mastering **Data Structures & Algori
 ### 🎯 Visual Progress Breakdown
 
 ```text
-🟢 Easy    [███████████████████████████████████░░░░░░░░░] 128 / 161 (79.5%)
-🟡 Medium  [███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]  26 / 161 (16.1%)
-🔴 Hard    [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]   7 / 161 ( 4.3%)
+🟢 Easy    [███████████████████████████████████░░░░░░░░░] 128 / 162 (79.0%)
+🟡 Medium  [███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]  26 / 162 (16.0%)
+🔴 Hard    [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]   8 / 162 ( 4.9%)
 ```
 <!-- STATS:END -->
 

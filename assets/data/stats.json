@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T18:32:39Z",
+  "generatedAt": "2026-12-29T18:35:11Z",
   "python3": {
     "Easy": 118,
     "Medium": 24,
-    "Hard": 7
+    "Hard": 8
   },
   "sql": {
     "Easy": 10,
@@ -11,17 +11,17 @@
     "Hard": 0
   },
   "totals": {
-    "python3": 149,
+    "python3": 150,
     "sql": 12,
     "easy": 128,
     "medium": 26,
-    "hard": 7,
-    "all": 161
+    "hard": 8,
+    "all": 162
   },
   "percentages": {
-    "easy": 79.5,
-    "medium": 16.1,
-    "hard": 4.3
+    "easy": 79.0,
+    "medium": 16.0,
+    "hard": 4.9
   },
   "problems": [
     {
@@ -1038,6 +1038,13 @@
       "language": "Python3",
       "difficulty": "Hard",
       "path": "Python3/Hard/2262. Total Appeal of A String.py"
+    },
+    {
+      "id": "23",
+      "title": "Merge k Sorted Lists",
+      "language": "Python3",
+      "difficulty": "Hard",
+      "path": "Python3/Hard/23. Merge k Sorted Lists.py"
     },
     {
       "id": "3116",
