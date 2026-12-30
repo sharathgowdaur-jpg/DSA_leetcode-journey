@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T18:35:11Z",
+  "generatedAt": "2026-12-30T14:57:29Z",
   "python3": {
-    "Easy": 118,
+    "Easy": 119,
     "Medium": 24,
     "Hard": 8
   },
@@ -11,15 +11,15 @@
     "Hard": 0
   },
   "totals": {
-    "python3": 150,
+    "python3": 151,
     "sql": 12,
-    "easy": 128,
+    "easy": 129,
     "medium": 26,
     "hard": 8,
-    "all": 162
+    "all": 163
   },
   "percentages": {
-    "easy": 79.0,
+    "easy": 79.1,
     "medium": 16.0,
     "hard": 4.9
   },
@@ -268,6 +268,13 @@
       "language": "Python3",
       "difficulty": "Easy",
       "path": "Python3/Easy/2037. Minimum Number of Moves to Seat Everyone.py"
+    },
+    {
+      "id": "2053",
+      "title": "Kth Distinct String in an Array",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/2053. Kth Distinct String in an Array.py"
     },
     {
       "id": "2089",
