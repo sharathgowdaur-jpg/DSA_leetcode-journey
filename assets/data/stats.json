@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T14:57:29Z",
+  "generatedAt": "2026-12-31T16:57:59Z",
   "python3": {
-    "Easy": 119,
+    "Easy": 120,
     "Medium": 24,
     "Hard": 8
   },
@@ -11,16 +11,16 @@
     "Hard": 0
   },
   "totals": {
-    "python3": 151,
+    "python3": 152,
     "sql": 12,
-    "easy": 129,
+    "easy": 130,
     "medium": 26,
     "hard": 8,
-    "all": 163
+    "all": 164
   },
   "percentages": {
-    "easy": 79.1,
-    "medium": 16.0,
+    "easy": 79.3,
+    "medium": 15.9,
     "hard": 4.9
   },
   "problems": [
@@ -205,6 +205,13 @@
       "language": "Python3",
       "difficulty": "Easy",
       "path": "Python3/Easy/171. Excel Sheet Column Number.py"
+    },
+    {
+      "id": "1791",
+      "title": "Find Center of Star Graph",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1791. Find Center of Star Graph.py"
     },
     {
       "id": "1822",
