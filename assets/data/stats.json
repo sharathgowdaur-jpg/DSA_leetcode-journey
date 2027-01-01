@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T16:57:59Z",
+  "generatedAt": "2027-01-01T07:36:22Z",
   "python3": {
-    "Easy": 120,
+    "Easy": 121,
     "Medium": 24,
     "Hard": 8
   },
@@ -11,17 +11,17 @@
     "Hard": 0
   },
   "totals": {
-    "python3": 152,
+    "python3": 153,
     "sql": 12,
-    "easy": 130,
+    "easy": 131,
     "medium": 26,
     "hard": 8,
-    "all": 164
+    "all": 165
   },
   "percentages": {
-    "easy": 79.3,
-    "medium": 15.9,
-    "hard": 4.9
+    "easy": 79.4,
+    "medium": 15.8,
+    "hard": 4.8
   },
   "problems": [
     {
@@ -380,6 +380,13 @@
       "language": "Python3",
       "difficulty": "Easy",
       "path": "Python3/Easy/2778. Sum of Squares of Special Elements .py"
+    },
+    {
+      "id": "278",
+      "title": "First Bad Version",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/278. First Bad Version.py"
     },
     {
       "id": "2824",
