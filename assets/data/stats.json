@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T07:36:22Z",
+  "generatedAt": "2027-01-02T15:19:16Z",
   "python3": {
-    "Easy": 121,
+    "Easy": 122,
     "Medium": 24,
     "Hard": 8
   },
@@ -11,16 +11,16 @@
     "Hard": 0
   },
   "totals": {
-    "python3": 153,
+    "python3": 154,
     "sql": 12,
-    "easy": 131,
+    "easy": 132,
     "medium": 26,
     "hard": 8,
-    "all": 165
+    "all": 166
   },
   "percentages": {
-    "easy": 79.4,
-    "medium": 15.8,
+    "easy": 79.5,
+    "medium": 15.7,
     "hard": 4.8
   },
   "problems": [
@@ -212,6 +212,13 @@
       "language": "Python3",
       "difficulty": "Easy",
       "path": "Python3/Easy/1791. Find Center of Star Graph.py"
+    },
+    {
+      "id": "1796",
+      "title": "Second Largest Digit in a String",
+      "language": "Python3",
+      "difficulty": "Easy",
+      "path": "Python3/Easy/1796. Second Largest Digit in a String.py"
     },
     {
       "id": "1822",
